@@ -548,9 +548,36 @@ li
   margin-bottom: 0.625rem;
 }
 
+.page-body li
+{
+  font-size: 1.05rem;
+  color: var(--bark-dark);
+  padding-left: 3rem;
+  text-indent: -3rem;
+  margin-bottom: 0.75rem;
+  list-style-type: disc;
+  line-height: 1.6;
+}
+/* Intro bullets: native outside markers give a true hanging indent,
+   so wrapped lines align with the first line's text, not the bullet. */
+.page-body ul {
+  padding-left: 1.5em;         /* gutter for the bullet; em so it scales with the text */
+}
+
+.page-body li {
+  padding-left: 0;
+  text-indent: 0;              /* cancels the global -3rem text-indent */
+  font-size: inherit;
+  line-height: inherit;
+  list-style-type: disc;
+  list-style-position: outside;
+}
+
+/*
+
 .page-body ul li::before {
   content: '•';
-  color: var(--rust);
+  color: var(--bark);
   position: absolute;
   left: 1em;
 }
@@ -561,7 +588,7 @@ li
   content: '–';
   left: 1rem;
 }
-
+*/
 .page-body ol {
   padding-left: 0;
   list-style: none;
