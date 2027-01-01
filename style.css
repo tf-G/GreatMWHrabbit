@@ -282,16 +282,16 @@ body {
 
 .hero-cta {
   display: inline-block;
-  background: var(--purple);
-  color: var(--white);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ivory); 
   text-decoration: none;
   padding: 0.75rem 0.75rem;
   margin-left: -0.75rem;
   border-radius: 1px;
-  border-color: var(--white);
   font-family: var(--font-display);
   font-size: 1.5rem;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.03em;
   transition: background 0.2s, transform 0.15s;
   align-self: flex-start;
@@ -342,7 +342,7 @@ body {
 }
 
 .intro-text {
-  font-size: 1.25rem;          /* ~1.25rem at default size; scales with browser text-size setting */
+  font-size: 1.5rem;          /* ~1.25rem at default size; scales with browser text-size setting */
   color: var(--bark-dark);
  /* max-width: 48.75rem; */
   line-height: 1.8;
